@@ -1,0 +1,88 @@
+body{ background-color: none;
+}
+
+img { border-radius: 70%;
+     max-width: 100%;
+	 display: inline;
+
+}
+
+header { 
+	     width: 20%;
+         float: left;
+		 text-decoration: underline;
+		 background-color: #;
+}
+
+nav {
+	width: 35%;
+      float: right;
+	  margin: 5em 3em 0 0;
+	  
+}	
+nav dt { list-style-type: none;
+         margin: 0;
+		 text-align: right;
+}		 
+
+nav li {  display:block;
+         font-size: 1.75em;
+
+}
+
+nav li a { display: inline-block;
+           color: red;
+		   text-align: center;
+		   padding: 0.8em 1em;
+		   text-decoration: underline;
+}
+
+main { 
+       clear: left;
+	   background-color: red;
+	   padding: 2%;
+	   font-size: 1.2em;
+	   
+}	  
+
+caption { font-size: 1.5em;
+         font-weight: bold;
+		 
+}
+
+		 
+#workshop #items { width: 25%;
+			   float: left;
+			   margin: 0 2&
+			   
+}		
+
+#contact a { color: black;
+             text-decoration: none;
+
+}			 
+ 
+
+footer p { 
+          text-align: center;
+		  color: black;
+		  padding: 0 1em
+		  
+}
+
+footer p a { 
+            color: blue;
+            text-decoration: none;
+}	
+
+/* style rules for mobile viewport*/
+
+/* style rule for header*/
+
+header {
+         position: -webkit-sticky;
+         position: sticky; 
+		 
+		 
+    
+}	
